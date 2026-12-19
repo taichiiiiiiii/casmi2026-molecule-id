@@ -1,0 +1,52 @@
+# データ (download.sh で data/ に取得する)
+data/
+outputs/
+results/
+work/
+*.parquet
+*.pq
+*.h5
+*.zarr
+
+# 提出物
+submission.csv
+
+# Kaggle 認証 (config はローカル)
+kaggle.json
+.kaggle/
+
+# モデル重み / アーティファクト
+checkpoints/
+*.ckpt
+*.safetensors
+wandb/
+mlruns/
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter / logs
+.ipynb_checkpoints/
+*.ipynb
+*.log
+.nfs*
+
+# ローカル設定
+.env
+secrets.toml
+
+# Kaggle に push するノートブックは追跡する
+!kernels/**/*.ipynb
+
+# 生成物（make_ranker_kernel.py が作る。コードは scripts/ にあるので二重管理しない）
+kernels/casmi26_ranker_code/
+.agent.lock
+
+# 実行ログ（ローカルの記録。追跡しない）
+logs/
